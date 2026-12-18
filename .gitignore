@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+server.log
+server.pid
+desk_*.png
+mobile_*.png
+claim_full.png
+analysis_run.log
